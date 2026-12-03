@@ -123,3 +123,4 @@ A checked box means the entire book file has been compared character-for-charact
 
 - [x] Acts
 - [x] Romans
+- [x] 1 Corinthians
