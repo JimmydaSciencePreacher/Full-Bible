@@ -55,7 +55,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Ruth
 - [x] 1 Samuel
 - [x] 2 Samuel
-- [ ] 1 Kings
+- [x] 1 Kings
 - [ ] 2 Kings
 - [ ] 1 Chronicles
 - [ ] 2 Chronicles
