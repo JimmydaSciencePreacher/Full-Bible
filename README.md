@@ -41,13 +41,13 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 
 ## Progress
 
-All books are unchecked while the repository is rebuilt from the consistent 1769 KJV source.
+Genesis has been rebuilt and verified from the consistent 1769 KJV source. The remaining books are unchecked.
 
 ### Old Testament
 
 - [x] Genesis
-- [x] Exodus
-- [x] Leviticus
+- [ ] Exodus
+- [ ] Leviticus
 - [ ] Numbers
 - [ ] Deuteronomy
 - [ ] Joshua
