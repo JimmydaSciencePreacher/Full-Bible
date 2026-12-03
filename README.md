@@ -65,7 +65,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Job
 - [x] Psalms
 - [x] Proverbs
-- [ ] Ecclesiastes
+- [x] Ecclesiastes
 - [ ] Song of Solomon
 - [ ] Isaiah
 - [ ] Jeremiah
