@@ -47,7 +47,7 @@ All books are unchecked while the repository is rebuilt from the consistent 1769
 
 - [x] Genesis
 - [x] Exodus
-- [ ] Leviticus
+- [x] Leviticus
 - [ ] Numbers
 - [ ] Deuteronomy
 - [ ] Joshua
