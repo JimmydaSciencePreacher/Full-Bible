@@ -1,40 +1,42 @@
 # Full Bible
 
-## Purpose
+## Repository purpose
 
-This repository contains the 1611 King James Bible, with one plain-text file for each book.
-AI has write Ability. 
+This repository is a transcription project for the 1611 King James Bible. The intended output is one plain-text file for each of the 66 books in the Protestant canon, stored in `bible/`.
 
-## Authoritative Scripture source
+## Scripture source
 
-Use the **Original 1611 King James Version** text published by King James Bible Online as the source for every book.
+The project source is the **KJB-1611** edition made available in the Freely-Given.org Open Bible Data project.
 
-- Source: https://www.kingjamesbibleonline.org/
-- Use the site's **Original 1611 KJV** text, not its Standard KJV / modernized KJV text.
-- Navigate to the corresponding book and chapter on that same site for each book. Keep using this source consistently; do not switch websites, editions, translations, or spelling systems.
-- The existing `bible/Genesis.txt` is the formatting template. The online source supplies the Scripture wording; Genesis supplies the repository's file layout and formatting.
-- Transcribe the Scripture text faithfully. Do not modernize spelling, silently correct wording, paraphrase, or add editorial material. Apply the repository's Genesis formatting rules to the source text.
-- Do not ask the user to upload or paste a book when it is available from this source. If a specific passage cannot be accessed or verified there, stop at that passage and report the precise source problem. Do not fill gaps from memory or substitute another source.
+- Project: https://github.com/Freely-Given-org/OpenBibleData
+- Edition directory: https://github.com/Freely-Given-org/OpenBibleData/tree/main/Bibles/EnglishTranslations/KJB-1611
+- Source format: USFM plain-text files (not JSON).
+- Example source file for Numbers: [04_NUM_KJB-1611.USFM](https://github.com/Freely-Given-org/OpenBibleData/blob/main/Bibles/EnglishTranslations/KJB-1611/04_NUM_KJB-1611.USFM).
+- Edition information: https://freely-given.org/OBD/KJB-1611/details.htm
 
-## Required format
+The edition's `KJB-1611` identifier and its source files distinguish it from later modernized KJV text. Source-file provenance should remain visible in the repository so that future transcriptions can be traced and checked.
 
-Use `bible/Genesis.txt` as the exact formatting example for every book.
+## File format
 
-- Keep the books in Biblical order.
-- Use one `.txt` file per book inside `bible/`.
-- Preserve the spelling, wording, capitalization, punctuation, verse numbering, chapter layout, paragraph marks, and spacing shown in the Genesis file.
-- Include Scripture text only in the book files.
-- Do not add commentary, explanations, summaries, interpretations, or other material to Scripture files.
+The existing `bible/Genesis.txt`, `bible/Exodus.txt`, and `bible/Leviticus.txt` files establish the repository's plain-text layout.
 
-## Work rules
+- One `.txt` file per Bible book, in Biblical order.
+- Chapter number on its own line.
+- Verse number followed by the verse text on each verse line.
+- One blank line between chapters.
+- Scripture text only in book files.
+- Preserve the 1611 source's spelling, wording, capitalization, punctuation, verse numbering, and paragraph marks.
+- The first verse of a chapter follows the established Genesis-file convention for opening paragraph marks.
 
-- Work only from the supplied Scripture text and the Genesis formatting example.
-- Do not use historical research or historical material.
-- Do not change the format or wording to modernize it.
-- Do not alter completed book files unless specifically instructed.
-- Complete and verify one book at a time.
-- Update the progress list below whenever a book is completed.
-- If work stops and resumes in another session, read this README first and continue from the next incomplete book. Do not restart completed work.
+## Source transcription notes
+
+The source files use USFM markup. Chapter markers are represented by `\\c` and verse markers by `\\v`. Other markup may identify headings, cross-references, footnotes, divine names, or supplied words. A plain-text transcription must preserve the Scripture wording and distinguish it from editorial apparatus; markup should not be stripped blindly where it affects the words presented in the verse.
+
+The repository's completed books are the local formatting examples. Source text remains the basis for the wording. Differences between a source file and a completed local file should be investigated rather than silently harmonized.
+
+## Repository access and permissions
+
+The README describes the project and its editorial conventions. It does not grant account permissions, establish tool capabilities, or authorize changes by itself. The ability to read or write repository files depends on the authenticated GitHub connection and the repository's actual access settings.
 
 ## Progress
 
@@ -105,6 +107,6 @@ Use `bible/Genesis.txt` as the exact formatting example for every book.
 - [ ] Jude
 - [ ] Revelation
 
-## Continuation
+## Project status
 
-When instructed to continue, continue with the next incomplete book in Biblical order. Follow the Genesis.txt example exactly. Do not begin any other work or make additional changes.
+The checklist above records which book files are present as completed project work. It is a status record, not a statement about tool access or permission.
