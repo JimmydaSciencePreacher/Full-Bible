@@ -85,7 +85,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Zephaniah
 - [x] Haggai
 - [x] Zechariah
-- [ ] Malachi
+- [x] Malachi
 
 ### New Testament
 
