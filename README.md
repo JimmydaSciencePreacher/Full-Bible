@@ -90,7 +90,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 ### New Testament
 
 - [x] Matthew
-- [ ] Mark
+- [x] Mark
 - [ ] Luke
 - [ ] John
 - [ ] Acts
