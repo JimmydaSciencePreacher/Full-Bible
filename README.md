@@ -41,7 +41,9 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 
 ## Progress
 
-Genesis has been rebuilt and verified from the consistent 1769 KJV source. The remaining books are unchecked.
+**File-presence checklist:** A checked box means that the matching `.txt` file is present in `bible/`. It records repository contents only. It does **not** mean that the book has been compared completely against the designated 1769 KJV source.
+
+**Source verification:** This is a separate, per-book task performed as work proceeds. A book should be described as source-verified only after its entire transcription has been compared against the designated 1769 KJV source. Do not infer source verification from a checked file-presence box.
 
 ### Old Testament
 
@@ -82,12 +84,12 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Habakkuk
 - [x] Zephaniah
 - [x] Haggai
-- [ ] Zechariah
+- [x] Zechariah
 - [ ] Malachi
 
 ### New Testament
 
-- [ ] Matthew
+- [x] Matthew
 - [ ] Mark
 - [ ] Luke
 - [ ] John
