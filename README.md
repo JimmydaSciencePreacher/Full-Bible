@@ -95,7 +95,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] John
 - [x] Acts
 - [x] Romans
-- [ ] 1 Corinthians
+- [x] 1 Corinthians
 - [ ] 2 Corinthians
 - [ ] Galatians
 - [ ] Ephesians
