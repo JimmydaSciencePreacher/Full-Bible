@@ -89,7 +89,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 
 - [x] Matthew
 - [x] Mark
-- [ ] Luke
+- [x] Luke
 - [ ] John
 - [ ] Acts
 - [ ] Romans
