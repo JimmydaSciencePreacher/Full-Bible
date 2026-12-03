@@ -72,7 +72,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Lamentations
 - [x] Ezekiel
 - [x] Daniel
-- [ ] Hosea
+- [x] Hosea
 - [ ] Joel
 - [ ] Amos
 - [ ] Obadiah
