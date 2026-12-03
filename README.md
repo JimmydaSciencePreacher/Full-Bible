@@ -10,7 +10,7 @@ Use only the **King James Version, standardized 1769 text (Oxford edition associ
 
 The edition authority is the eBible.org **King James (Authorized) Version, eng-kjv2006**, identified as the standardized 1769 KJV. For plain-text verse-by-verse transcription, use the complete 1769 KJV text file in the public GitHub repository below as the working text source, and keep the eBible edition record as the edition reference. Do not switch source editions midway through the project.
 
-- Working plain-text source: https://github.com/pstephens/kingjames.bible/blob/master/kjv-src/kjv-1769.txt
+- Working plain-text source: https://github.com/pstephens/kingjames.bible/blob/main/kjv-src/kjv-1769.txt
 - Working source repository: https://github.com/pstephens/kingjames.bible
 
 The working text is formatted one verse per line with book headers and chapter:verse references. It does not supply paragraph pilcrows; therefore do not add pilcrows to transcriptions from this file. The text file is a plain-text source copy, not the eBible USFM archive.
@@ -93,7 +93,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Mark
 - [x] Luke
 - [x] John
-- [ ] Acts
+- [x] Acts
 - [ ] Romans
 - [ ] 1 Corinthians
 - [ ] 2 Corinthians
