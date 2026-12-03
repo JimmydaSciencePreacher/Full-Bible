@@ -53,7 +53,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
-- [ ] 1 Samuel
+- [x] 1 Samuel
 - [ ] 2 Samuel
 - [ ] 1 Kings
 - [ ] 2 Kings
