@@ -44,7 +44,7 @@ The README describes the project and its editorial conventions. It does not gran
 - [x] Exodus
 - [x] Leviticus
 - [x] Numbers
-- [ ] Deuteronomy
+- [x] Deuteronomy
 - [ ] Joshua
 - [ ] Judges
 - [ ] Ruth
