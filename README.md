@@ -56,11 +56,11 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] 1 Samuel
 - [x] 2 Samuel
 - [x] 1 Kings
-- [ ] 2 Kings
-- [ ] 1 Chronicles
-- [ ] 2 Chronicles
-- [ ] Ezra
-- [ ] Nehemiah
+- [x] 2 Kings
+- [x] 1 Chronicles
+- [x] 2 Chronicles
+- [x] Ezra
+- [x] Nehemiah
 - [ ] Esther
 - [ ] Job
 - [ ] Psalms
