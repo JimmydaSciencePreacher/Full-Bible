@@ -29,7 +29,7 @@ Use `bible/Genesis.txt` as the exact formatting example for every book.
 
 - [x] Genesis
 - [x] Exodus
-- [ ] Leviticus
+- [x] Leviticus
 - [ ] Numbers
 - [ ] Deuteronomy
 - [ ] Joshua
