@@ -116,3 +116,10 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [ ] 3 John
 - [ ] Jude
 - [ ] Revelation
+
+### Source verification
+
+A checked box means the entire book file has been compared character-for-character (after normalizing line endings) with the designated 1769 KJV working source, using the required chapter/verse layout. File presence alone does not count as source verification.
+
+- [x] Acts
+- [x] Romans
