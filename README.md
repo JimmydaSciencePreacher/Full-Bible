@@ -50,7 +50,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Leviticus
 - [x] Numbers
 - [x] Deuteronomy
-- [ ] Joshua
+- [x] Joshua
 - [ ] Judges
 - [ ] Ruth
 - [ ] 1 Samuel
