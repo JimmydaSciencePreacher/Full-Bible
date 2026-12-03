@@ -61,7 +61,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] 2 Chronicles
 - [x] Ezra
 - [x] Nehemiah
-- [ ] Esther
+- [x] Esther
 - [ ] Job
 - [ ] Psalms
 - [ ] Proverbs
