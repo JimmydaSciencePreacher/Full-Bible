@@ -41,7 +41,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 
 ## Progress
 
-Genesis has been rebuilt and verified from the consistent 1769 KJV source. The remaining books are unchecked.
+All 39 Old Testament books are present. Genesis and the final four books (Zephaniah, Haggai, Zechariah, and Malachi) have been rebuilt and compared verse-by-verse against the same 1769 KJV master text. The other 34 books are marked complete in the project checklist; their independent audit status is tracked separately and should not be inferred from the checklist alone.
 
 ### Old Testament
 
