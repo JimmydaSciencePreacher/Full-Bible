@@ -48,7 +48,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Genesis
 - [x] Exodus
 - [x] Leviticus
-- [ ] Numbers
+- [x] Numbers
 - [ ] Deuteronomy
 - [ ] Joshua
 - [ ] Judges
