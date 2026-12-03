@@ -1,38 +1,19 @@
-# Controlling Source Register
+# Source Register
 
-## Project target
+## Working transcription source
 
-The repository owner's requested target is the **1611 King James Version**, not a later standardized or revised KJV text.
+- Repository: [aruljohn/Bible-kjv-1611](https://github.com/aruljohn/Bible-kjv-1611)
+- Source description: The source repository describes its contents as an original KJV 1611 transcription, with 80 books in separate JSON files.
+- Book inventory: `Books.json` lists 80 books, including the Apocrypha.
+- Example text inspected: `Genesis.json`, beginning Genesis 1:1 with the spelling “Heauen” and “Earth”.
+- Use in this repository: Initial working transcription source for importing the Bible text, beginning with Genesis.
+- Verification status: **UNVERIFIED AGAINST A COMPLETE 1611 PRINTED WITNESS.** This is a community-maintained digital transcription, not itself proof of every reading in a specific 1611 copy.
+- Rule: Preserve the imported wording exactly during transfer. Do not silently modernize or correct it. Record discrepancies found against page images rather than altering text without review.
 
-## Source status
+## Historical witness for verification
 
-**UNRESOLVED — no controlling digital source has yet been approved or entered.**
+A digitized 1611 Bible scan is available through [Internet Archive](https://archive.org/details/1611TheAuthorizedKingJamesBible). It is a candidate page-image witness for checking spelling, punctuation, and completeness. Its precise issue/copy identification and complete coverage must be checked before the transcription can be labelled fully verified.
 
-The year and edition label alone are not enough to identify the exact digital witness from which every word will be copied. Before transcription begins, record the actual source used.
+## Text integrity
 
-## Required source record
-
-Complete every field that applies:
-
-| Field | Required record |
-|---|---|
-| Printed edition / witness | Exact title-page or bibliographic identification |
-| Publication details | Place, printer/publisher, and year as shown by the witness |
-| Digital repository | Institution or repository hosting the digital copy |
-| Stable source location | Persistent URL or catalogue identifier |
-| Specific copy | Shelfmark, scan identifier, or edition/copy identifier where available |
-| Transcription basis | Whether text is taken from page images, a diplomatic transcription, or another identified representation |
-| Access date | Date the source was consulted |
-| Scope | Whether the source covers the complete Old and New Testaments |
-| Known limitations | Missing pages, damaged type, OCR uncertainty, editorial intervention, or other limitations |
-| Approval | Explicit approval by the repository owner |
-
-## Source integrity rules
-
-- Do not substitute a 1769, 1873, modernized, or otherwise later KJV text for the requested 1611 target.
-- Do not assume that a text labelled simply “KJV” is a transcription of the 1611 printing.
-- Do not treat Strong's Concordance as proof of the exact wording or typography of a particular 1611 printed copy.
-- OCR may assist discovery or comparison, but uncertain readings must be checked against the approved witness.
-- If more than one witness is needed to resolve a damaged or missing reading, document the issue and obtain owner approval before adopting a reading.
-
-**Transcription must not begin until this register identifies one approved controlling source.**
+Strong's Concordance is a separate lexical study resource. It is not a source for changing the English Bible text and is not to be inserted into Scripture files.
