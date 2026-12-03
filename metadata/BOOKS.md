@@ -1,7 +1,5 @@
 # Canonical Book Order
 
-## Old Testament
-
 1. Genesis
 2. Exodus
 3. Leviticus
@@ -41,9 +39,6 @@
 37. Haggai
 38. Zechariah
 39. Malachi
-
-## New Testament
-
 40. Matthew
 41. Mark
 42. Luke
@@ -71,3 +66,17 @@
 64. 3 John
 65. Jude
 66. Revelation
+67. 1 Esdras
+68. 2 Esdras
+69. Tobit
+70. Judith
+71. Wisdom of Solomon
+72. Ecclesiasticus
+73. Baruch
+74. Letter of Jeremiah
+75. Prayer of Azariah
+76. Susanna
+77. Bel and the Dragon
+78. Prayer of Manasseh
+79. 1 Maccabees
+80. 2 Maccabees
