@@ -78,7 +78,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Obadiah
 - [x] Jonah
 - [x] Micah
-- [ ] Nahum
+- [x] Nahum
 - [ ] Habakkuk
 - [ ] Zephaniah
 - [ ] Haggai
