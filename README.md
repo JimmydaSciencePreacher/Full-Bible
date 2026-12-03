@@ -1,36 +1,24 @@
-# Full Bible — 1611 King James Version
+# The King James Bible — 1611
 
-This repository is being prepared to hold a complete, word-for-word transcription of the **1611 King James Bible** selected by the repository owner.
+This repository is for the complete 1611 King James Bible text, including the books printed with the 1611 edition.
 
-## Governing rule
+## Scripture text
 
-The Bible text must be copied from one explicitly identified controlling 1611 source. It must not be reconstructed from memory, paraphrased, modernized, silently corrected, or mixed with a later KJV edition.
+- Scripture files are stored under `bible/`.
+- The text is kept separate from study material and lexical resources.
+- Strong's Concordance is a separate study reference for Hebrew and Greek word study; it does not replace or alter the Bible text.
+- Preserve the source spelling and wording. Do not silently modernize or correct readings.
 
-**No Scripture transcription is authorized until the controlling source has been identified and recorded in [the source register](sources/SOURCE-REGISTER.md).** A file is not verified merely because it looks familiar or agrees with another later KJV text.
+## Book order
 
-## Repository layout
+The 80-book inventory is recorded in [metadata/BOOKS.md](metadata/BOOKS.md).
 
-- `bible/` — final Bible text, organized as one file per canonical book after source approval.
-- `metadata/` — canonical book order and structural reference information.
-- `sources/` — controlling-source identification and provenance.
-- `verification/` — transcription and checking rules.
-- `scripts/` — future validation utilities; scripts do not replace comparison with the controlling source.
+## Current transcription status
 
-## Intended workflow
+Genesis has been added as a working transcription from the digital source recorded in [sources/SOURCE-REGISTER.md](sources/SOURCE-REGISTER.md). It has **not yet been fully verified against the page images of a specific 1611 printed copy**. Do not describe the repository as a fully verified transcription until that comparison is complete.
 
-1. Identify and record the exact 1611 source edition and digital witness to be transcribed.
-2. Confirm the transcription conventions required by that witness (including spelling, capitalization, punctuation, and any original typographic forms the project intends to preserve).
-3. Prepare the complete set of book files.
-4. Transcribe the complete Bible from the controlling source—not from model memory or a different KJV edition.
-5. Compare each file against the controlling source and record the verification status.
-6. Publish the completed collection only with an accurate source and verification record.
+## Repository areas
 
-## Status
-
-This is the initial repository framework. **It does not yet contain Bible text and does not claim that any Scripture has been transcribed or verified.**
-
-See:
-- [Source register](sources/SOURCE-REGISTER.md)
-- [Transcription standard](verification/TRANSCRIPTION-STANDARD.md)
-- [Verification record](verification/VERIFICATION-RECORD.md)
-- [Book list and file plan](metadata/BOOKS.md)
+- `bible/` — Scripture text only.
+- `metadata/` — book order and structural reference data.
+- `sources/` — source identification and provenance.
