@@ -109,4 +109,4 @@ The README describes the project and its editorial conventions. It does not gran
 
 ## Project status
 
-The checklist above records which book files are present as completed project work. It is a status record, not a statement about tool access or permission.
+The checklist above records which book files are present as completed project work. 
