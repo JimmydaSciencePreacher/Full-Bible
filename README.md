@@ -96,7 +96,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
-- [ ] 2 Corinthians
+- [x] 2 Corinthians
 - [ ] Galatians
 - [ ] Ephesians
 - [ ] Philippians
@@ -124,3 +124,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
+- [x] 2 Corinthians
