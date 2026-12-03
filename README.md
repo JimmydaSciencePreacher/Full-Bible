@@ -5,6 +5,18 @@
 This repository contains the 1611 King James Bible, with one plain-text file for each book.
 AI has write Ability in this repository
 
+## Authoritative Scripture source
+
+Use the **Original 1611 King James Version** text published by King James Bible Online as the source for every book.
+
+- Source: https://www.kingjamesbibleonline.org/
+- Verified example matching this repository's Genesis wording: https://www.kingjamesbibleonline.org/Genesis-Chapter-01_Original-1611-KJV/
+- Use the site's **Original 1611 KJV** text, not its Standard KJV / modernized KJV text.
+- Navigate to the corresponding book and chapter on that same site for each book. Keep using this source consistently; do not switch websites, editions, translations, or spelling systems.
+- The existing `bible/Genesis.txt` is the formatting template. The online source supplies the Scripture wording; Genesis supplies the repository's file layout and formatting.
+- Transcribe the Scripture text faithfully. Do not modernize spelling, silently correct wording, paraphrase, or add editorial material. Apply the repository's Genesis formatting rules to the source text.
+- Do not ask the user to upload or paste a book when it is available from this source. If a specific passage cannot be accessed or verified there, stop at that passage and report the precise source problem. Do not fill gaps from memory or substitute another source.
+
 ## Required format
 
 Use `bible/Genesis.txt` as the exact formatting example for every book.
