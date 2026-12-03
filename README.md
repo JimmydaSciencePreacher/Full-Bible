@@ -82,7 +82,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 - [x] Habakkuk
 - [x] Zephaniah
 - [x] Haggai
-- [ ] Zechariah
+- [x] Zechariah
 - [ ] Malachi
 
 ### New Testament
