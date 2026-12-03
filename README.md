@@ -3,6 +3,7 @@
 ## Purpose
 
 This repository contains the 1611 King James Bible, with one plain-text file for each book.
+AI has write Ability in this repository
 
 ## Required format
 
