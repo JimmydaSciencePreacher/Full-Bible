@@ -8,7 +8,12 @@ This repository contains a faithful transcription of the 66 books of the Protest
 
 Use only the **King James Version, standardized 1769 text (Oxford edition associated with Benjamin Blayney)** for every book. Do not mix this text with the 1611 first-edition spelling or with the New King James Version (NKJV).
 
-The project's source is the eBible.org **King James (Authorized) Version, eng-kjv2006**, which identifies its text as the standardized 1769 KJV and supplies USFM files for the 66-book canon.
+The edition authority is the eBible.org **King James (Authorized) Version, eng-kjv2006**, identified as the standardized 1769 KJV. For plain-text verse-by-verse transcription, use the complete 1769 KJV text file in the public GitHub repository below as the working text source, and keep the eBible edition record as the edition reference. Do not switch source editions midway through the project.
+
+- Working plain-text source: https://github.com/pstephens/kingjames.bible/blob/master/kjv-src/kjv-1769.txt
+- Working source repository: https://github.com/pstephens/kingjames.bible
+
+The working text is formatted one verse per line with book headers and chapter:verse references. It does not supply paragraph pilcrows; therefore do not add pilcrows to transcriptions from this file. The text file is a plain-text source copy, not the eBible USFM archive.
 
 - Edition information: https://www.ebible.org/find/show.php?id=eng-kjv2006
 - Direct USFM source archive: https://ebible.org/Scriptures/eng-kjv2006_usfm.zip
@@ -40,7 +45,7 @@ All books are unchecked while the repository is rebuilt from the consistent 1769
 
 ### Old Testament
 
-- [ ] Genesis
+- [x] Genesis
 - [ ] Exodus
 - [ ] Leviticus
 - [ ] Numbers
