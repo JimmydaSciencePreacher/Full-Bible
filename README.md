@@ -92,3 +92,7 @@ Use `bible/Genesis.txt` as the exact formatting example for every book.
 - [ ] 3 John
 - [ ] Jude
 - [ ] Revelation
+
+## Continuation
+
+When instructed to continue, continue with the next incomplete book in Biblical order. Follow the Genesis.txt example exactly. Do not begin any other work or make additional changes.
