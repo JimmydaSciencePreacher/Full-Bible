@@ -92,7 +92,3 @@ Use `bible/Genesis.txt` as the exact formatting example for every book.
 - [ ] 3 John
 - [ ] Jude
 - [ ] Revelation
-
-## Next step
-
-Add `bible/Exodus.txt`, matching the Genesis example exactly.
