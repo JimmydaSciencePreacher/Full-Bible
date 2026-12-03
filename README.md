@@ -2,50 +2,50 @@
 
 ## Repository purpose
 
-This repository is a transcription project for the 1611 King James Bible. The intended output is one plain-text file for each of the 66 books in the Protestant canon, stored in `bible/`.
+This repository contains a faithful transcription of the 66 books of the Protestant canon in one consistent edition of the King James Bible.
 
-## Scripture source
+## Master text and edition
 
-The project source is the **KJB-1611** edition made available in the Freely-Given.org Open Bible Data project.
+Use only the **King James Version, standardized 1769 text (Oxford edition associated with Benjamin Blayney)** for every book. Do not mix this text with the 1611 first-edition spelling or with the New King James Version (NKJV).
 
-- Project: https://github.com/Freely-Given-org/OpenBibleData
-- Edition directory: https://github.com/Freely-Given-org/OpenBibleData/tree/main/Bibles/EnglishTranslations/KJB-1611
-- Source format: USFM plain-text files (not JSON).
-- Example source file for Numbers: [04_NUM_KJB-1611.USFM](https://github.com/Freely-Given-org/OpenBibleData/blob/main/Bibles/EnglishTranslations/KJB-1611/04_NUM_KJB-1611.USFM).
-- Edition information: https://freely-given.org/OBD/KJB-1611/details.htm
+The project's source is the eBible.org **King James (Authorized) Version, eng-kjv2006**, which identifies its text as the standardized 1769 KJV and supplies USFM files for the 66-book canon.
 
-The edition's `KJB-1611` identifier and its source files distinguish it from later modernized KJV text. Source-file provenance should remain visible in the repository so that future transcriptions can be traced and checked.
+- Edition information: https://www.ebible.org/find/show.php?id=eng-kjv2006
+- Direct USFM source archive: https://ebible.org/Scriptures/eng-kjv2006_usfm.zip
+- Source description and 1769 edition notes: https://freely-given.org/OBD/KJB-1769/details.htm
+- CrossWire's description of its 1769 Oxford reference text: https://wiki.crosswire.org/CrossWire_KJV
 
-## File format
+The eBible source describes the text as the standardized 1769 edition, protocanon only, with Strong's numbers added. The Strong's numbers and USFM control markup are source apparatus, not Bible wording; do not include them in the plain-text book files. Preserve all actual Scripture words, including words traditionally printed in italics.
 
-The existing `bible/Genesis.txt`, `bible/Exodus.txt`, and `bible/Leviticus.txt` files establish the repository's plain-text layout.
+The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "thou," and "ye"). "Modern spelling" means the standardized later spelling, not contemporary paraphrasing or NKJV wording.
 
-- One `.txt` file per Bible book, in Biblical order.
+## Transcription rules
+
+- One plain-text `.txt` file per book, in Biblical order, under `bible/`.
+- Use the same 1769 KJV source edition for all 66 books.
+- Preserve the source's wording, spelling, capitalization, punctuation, verse numbering, and paragraph structure.
+- Do not paraphrase, summarize, modernize the grammar, silently correct, or harmonize the text.
+- Do not import wording or spelling from the 1611 edition or the NKJV.
 - Chapter number on its own line.
 - Verse number followed by the verse text on each verse line.
 - One blank line between chapters.
-- Scripture text only in book files.
-- Preserve the 1611 source's spelling, wording, capitalization, punctuation, verse numbering, and paragraph marks.
-- The first verse of a chapter follows the established Genesis-file convention for opening paragraph marks.
-
-## Source transcription notes
-
-The source files use USFM markup. Chapter markers are represented by `\\c` and verse markers by `\\v`. Other markup may identify headings, cross-references, footnotes, divine names, or supplied words. A plain-text transcription must preserve the Scripture wording and distinguish it from editorial apparatus; markup should not be stripped blindly where it affects the words presented in the verse.
-
-The repository's completed books are the local formatting examples. Source text remains the basis for the wording. Differences between a source file and a completed local file should be investigated rather than silently harmonized.
-
-## Repository access and permissions
-
-The README describes the project and its editorial conventions. It does not grant account permissions, establish tool capabilities, or authorize changes by itself. The ability to read or write repository files depends on the authenticated GitHub connection and the repository's actual access settings.
+- Use the pilcrow (`¶`) only where the selected source marks a paragraph beginning. Do not add it by guesswork.
+- Book files contain Scripture text only. Do not include headings, commentary, cross-references, footnotes, Strong's numbers, or other editorial apparatus unless they are part of the Scripture text itself.
+- Treat source markup carefully. Remove markup only after confirming it is not part of the verse wording or paragraph structure.
+- A book is marked complete only after its entire text has been transcribed and checked against the same master source.
 
 ## Progress
 
-- [x] Genesis
-- [x] Exodus
-- [x] Leviticus
-- [x] Numbers
-- [x] Deuteronomy
-- [x] Joshua
+All books are unchecked while the repository is rebuilt from the consistent 1769 KJV source.
+
+### Old Testament
+
+- [ ] Genesis
+- [ ] Exodus
+- [ ] Leviticus
+- [ ] Numbers
+- [ ] Deuteronomy
+- [ ] Joshua
 - [ ] Judges
 - [ ] Ruth
 - [ ] 1 Samuel
@@ -79,6 +79,9 @@ The README describes the project and its editorial conventions. It does not gran
 - [ ] Haggai
 - [ ] Zechariah
 - [ ] Malachi
+
+### New Testament
+
 - [ ] Matthew
 - [ ] Mark
 - [ ] Luke
@@ -106,7 +109,3 @@ The README describes the project and its editorial conventions. It does not gran
 - [ ] 3 John
 - [ ] Jude
 - [ ] Revelation
-
-## Project status
-
-The checklist above records which book files are present as completed project work. 
