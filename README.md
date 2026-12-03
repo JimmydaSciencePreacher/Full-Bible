@@ -87,7 +87,7 @@ Genesis has been rebuilt and verified from the consistent 1769 KJV source. The r
 
 ### New Testament
 
-- [ ] Matthew
+- [x] Matthew
 - [ ] Mark
 - [ ] Luke
 - [ ] John
