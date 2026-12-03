@@ -28,7 +28,7 @@ Use `bible/Genesis.txt` as the exact formatting example for every book.
 ## Progress
 
 - [x] Genesis
-- [ ] Exodus
+- [x] Exodus
 - [ ] Leviticus
 - [ ] Numbers
 - [ ] Deuteronomy
