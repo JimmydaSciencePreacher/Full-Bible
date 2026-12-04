@@ -50,7 +50,6 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Leviticus
 - [x] Numbers
 - [x] Deuteronomy
-- [x] Ezra
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
@@ -123,6 +122,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Genesis
 - [x] Exodus
 - [x] Deuteronomy
+- [x] Ezra
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
