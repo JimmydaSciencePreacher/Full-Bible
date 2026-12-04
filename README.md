@@ -128,3 +128,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] 2 Corinthians
 - [x] Galatians
 - [x] Philippians
+- [x] Colossians
