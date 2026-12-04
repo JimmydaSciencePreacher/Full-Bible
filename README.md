@@ -140,3 +140,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] 2 Peter
 - [x] 1 John
 - [x] 2 John
+- [x] 3 John
