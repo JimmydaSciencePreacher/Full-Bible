@@ -130,6 +130,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Proverbs
 - [x] Ecclesiastes
 - [x] Song of Solomon
+- [x] Isaiah
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
