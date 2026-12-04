@@ -47,8 +47,6 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 
 ### Old Testament
 
-- [x] Genesis
-- [x] Exodus
 - [x] Leviticus
 - [x] Numbers
 - [x] Deuteronomy
