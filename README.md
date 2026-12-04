@@ -130,6 +130,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Jonah
 - [x] Micah
 - [x] Nahum
+- [x] Habakkuk
 - [x] Ezra
 - [x] Nehemiah
 - [x] Esther
