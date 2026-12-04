@@ -136,3 +136,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] Philemon
 - [x] Hebrews
 - [x] James
+- [x] 1 Peter
