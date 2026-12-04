@@ -114,7 +114,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] 1 John
 - [x] 2 John
 - [x] 3 John
-- [ ] Jude
+- [x] Jude
 - [ ] Revelation
 
 ### Source verification
@@ -141,3 +141,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] 1 John
 - [x] 2 John
 - [x] 3 John
+- [x] Jude
