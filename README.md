@@ -167,6 +167,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] 1 Corinthians
 - [x] 2 Corinthians
 - [x] Galatians
+- [x] Ephesians
 - [x] Philippians
 - [x] Colossians
 - [x] 1 Thessalonians
