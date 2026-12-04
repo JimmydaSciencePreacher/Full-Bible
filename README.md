@@ -50,6 +50,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Leviticus
 - [x] Numbers
 - [x] Deuteronomy
+- [x] Ezra
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
