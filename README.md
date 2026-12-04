@@ -98,10 +98,9 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] 1 Corinthians
 - [x] 2 Corinthians
 - [x] Galatians
-- [x] Philippians
 - [x] Ephesians
 - [x] Philippians
-- [ ] Colossians
+- [x] Colossians
 - [ ] 1 Thessalonians
 - [ ] 2 Thessalonians
 - [ ] 1 Timothy
