@@ -126,6 +126,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Judges
 - [x] Ruth
 - [x] 1 Samuel
+- [x] 2 Samuel
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
