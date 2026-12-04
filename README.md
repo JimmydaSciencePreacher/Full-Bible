@@ -123,6 +123,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Exodus
 - [x] Deuteronomy
 - [x] Joshua
+- [x] Judges
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
