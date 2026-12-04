@@ -103,7 +103,6 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Colossians
 - [x] 1 Thessalonians
 - [x] 2 Thessalonians
-- [x] 2 Thessalonians
 - [ ] 1 Timothy
 - [ ] 2 Timothy
 - [ ] Titus
