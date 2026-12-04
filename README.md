@@ -75,6 +75,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Hosea
 - [x] Joel
 - [x] Amos
+- [x] Amos
 - [x] Obadiah
 - [x] Jonah
 - [x] Micah
