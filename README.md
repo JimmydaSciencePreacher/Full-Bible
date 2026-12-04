@@ -101,7 +101,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Ephesians
 - [x] Philippians
 - [x] Colossians
-- [ ] 1 Thessalonians
+- [x] 1 Thessalonians
 - [ ] 2 Thessalonians
 - [ ] 1 Timothy
 - [ ] 2 Timothy
@@ -128,3 +128,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] Galatians
 - [x] Philippians
 - [x] Colossians
+- [x] 1 Thessalonians
