@@ -73,7 +73,6 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Ezekiel
 - [x] Daniel
 - [x] Hosea
-- [x] Hosea
 - [x] Joel
 - [x] Amos
 - [x] Obadiah
@@ -124,6 +123,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Exodus
 - [x] Deuteronomy
 - [x] Daniel
+- [x] Hosea
 - [x] Ezra
 - [x] Nehemiah
 - [x] Esther
