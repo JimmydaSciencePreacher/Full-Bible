@@ -105,7 +105,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] 2 Thessalonians
 - [x] 1 Timothy
 - [x] 2 Timothy
-- [ ] Titus
+- [x] Titus
 - [ ] Philemon
 - [ ] Hebrews
 - [ ] James
@@ -132,3 +132,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] 2 Thessalonians
 - [x] 1 Timothy
 - [x] 2 Timothy
+- [x] Titus
