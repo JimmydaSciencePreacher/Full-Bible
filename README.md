@@ -156,6 +156,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] 2 Kings
 - [x] 1 Chronicles
 - [x] 2 Chronicles
+- [x] Matthew
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
