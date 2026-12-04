@@ -121,6 +121,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 
 A checked box means the entire book file has been compared character-for-character (after normalizing line endings) with the designated 1769 KJV working source, using the required chapter/verse layout. File presence alone does not count as source verification.
 
+- [x] Genesis
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
