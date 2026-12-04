@@ -127,6 +127,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Esther
 - [x] Job
 - [x] Psalms
+- [x] Proverbs
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
