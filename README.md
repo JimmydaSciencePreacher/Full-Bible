@@ -113,7 +113,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] 2 Peter
 - [x] 1 John
 - [x] 2 John
-- [ ] 3 John
+- [x] 3 John
 - [ ] Jude
 - [ ] Revelation
 
