@@ -109,7 +109,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 - [x] Philemon
 - [x] Hebrews
 - [x] James
-- [ ] 1 Peter
+- [x] 1 Peter
 - [ ] 2 Peter
 - [ ] 1 John
 - [ ] 2 John
