@@ -124,6 +124,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Deuteronomy
 - [x] Joshua
 - [x] Judges
+- [x] Ruth
 - [x] Acts
 - [x] Romans
 - [x] 1 Corinthians
