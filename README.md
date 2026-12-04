@@ -124,6 +124,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Deuteronomy
 - [x] Ezra
 - [x] Nehemiah
+- [x] Esther
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
