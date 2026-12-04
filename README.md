@@ -133,6 +133,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Isaiah
 - [x] Jeremiah
 - [x] Lamentations
+- [x] Ezekiel
 - [x] Joshua
 - [x] Judges
 - [x] Ruth
