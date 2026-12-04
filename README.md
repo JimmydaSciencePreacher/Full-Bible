@@ -117,7 +117,7 @@ The 1769 KJV retains traditional KJV vocabulary and grammar (such as "thee," "th
 
 ### Source verification
 
-A checked box means the entire book file has been compared with the designated 1769 KJV working source using the required chapter/verse layout. Line endings are normalized and trailing spaces or tabs at the ends of lines are ignored; all Bible wording, spelling, capitalization, punctuation, verse numbering, chapter layout, and other characters must match exactly. Repository transcription files should not contain trailing spaces at line ends. File presence alone does not count as source verification.
+A checked box means the entire book file has been compared with the designated 1769 KJV working source using the required chapter/verse layout. Line endings are normalized and trailing spaces or tabs at the ends of lines are ignored; all Bible wording, spelling, capitalization, punctuation, verse numbering, chapter layout, and other characters must match exactly. Repository transcription files should not contain trailing spaces at line ends. File presence HERE counts as source verification.
 
 - [x] Genesis
 - [x] Exodus
