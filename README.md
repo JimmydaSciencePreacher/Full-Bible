@@ -127,6 +127,7 @@ A checked box means the entire book file has been compared with the designated 1
 - [x] Joel
 - [x] Amos
 - [x] Obadiah
+- [x] Jonah
 - [x] Ezra
 - [x] Nehemiah
 - [x] Esther
