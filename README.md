@@ -129,3 +129,4 @@ A checked box means the entire book file has been compared character-for-charact
 - [x] Philippians
 - [x] Colossians
 - [x] 1 Thessalonians
+- [x] 2 Thessalonians
